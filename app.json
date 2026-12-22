@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "HappnClone",
+    "slug": "happn-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.yourname.happnclone",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Приложению нужен доступ к геолокации, чтобы находить людей рядом."
+        }
+      ]
+    ]
+  }
+}
