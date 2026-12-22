@@ -23,7 +23,9 @@ jobs:
           npm install
           npm install -g eas-cli
 
-      - name: Build Android APK
+      - name: Init & Build Android APK
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-        run: eas build --platform android --profile preview --non-interactive --no-wait
+        run: |
+          eas init --non-interactive --force
+          eas build --platform android --profile preview --non-interactive --no-wait
